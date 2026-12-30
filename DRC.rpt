@@ -1,0 +1,1017 @@
+** Drc report for picv4.kicad_pcb **
+** Created on 2026-12-29T18:19:00 **
+** Report includes: Errors, Warnings **
+
+** Found 250 DRC violations **
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.98 mils; actual 0.00 mils)
+    Rule: board setup constraints edge; error
+    @(3614.96 mils, 1166.73 mils): Segment of J2 on Edge.Cuts
+    @(3522.05 mils, 1175.00 mils): Track [GND] on Top, length 72.05 mils
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.98 mils; actual 0.00 mils)
+    Rule: board setup constraints edge; error
+    @(3614.96 mils, 1166.73 mils): Segment of J2 on Edge.Cuts
+    @(3550.00 mils, 1147.05 mils): Track [GND] on Top, length 39.53 mils
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.98 mils; actual 0.00 mils)
+    Rule: board setup constraints edge; error
+    @(3605.12 mils, 926.57 mils): Segment of J2 on Edge.Cuts
+    @(3550.00 mils, 950.00 mils): Track [Net-(D2-PadA)] on Top, length 43.11 mils
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.98 mils; actual 0.00 mils)
+    Rule: board setup constraints edge; error
+    @(3614.96 mils, 1127.36 mils): Segment of J2 on Edge.Cuts
+    @(3550.00 mils, 1147.05 mils): PTH pad 1 [GND] of J2
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.98 mils; actual 0.00 mils)
+    Rule: board setup constraints edge; error
+    @(3341.34 mils, 969.88 mils): Segment of J2 on Edge.Cuts
+    @(3361.02 mils, 1025.00 mils): PTH pad 2 [Net-(J2-Pad2)] of J2
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.98 mils; actual 0.00 mils)
+    Rule: board setup constraints edge; error
+    @(3494.88 mils, 887.20 mils): Segment of J2 on Edge.Cuts
+    @(3550.00 mils, 906.89 mils): PTH pad 3 [Net-(D2-PadA)] of J2
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(5724.21 mils, 612.99 mils): Segment on Edge.Cuts
+    @(3380.71 mils, 615.55 mils): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(5724.21 mils, 612.99 mils): Segment on Edge.Cuts
+    @(3719.29 mils, 615.55 mils): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(5724.21 mils, 612.99 mils): Segment on Edge.Cuts
+    @(3719.29 mils, 1178.54 mils): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2241.06 mils, 3153.94 mils): Reference field of J4
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2115.00 mils, 2652.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2191.00 mils, 3048.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2450.00 mils, 2435.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2450.00 mils, 2450.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2450.00 mils, 2665.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2450.00 mils, 2735.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2450.00 mils, 2765.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2450.00 mils, 2835.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2450.00 mils, 2865.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2450.00 mils, 2935.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2450.00 mils, 2965.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2450.00 mils, 3035.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2450.00 mils, 3250.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2225.00 mils, 612.99 mils): Segment on Edge.Cuts
+    @(2450.00 mils, 3265.00 mils): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(5724.21 mils, 612.99 mils): Segment on Edge.Cuts
+    @(4557.00 mils, 602.00 mils): Segment of U$6 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(5724.21 mils, 612.99 mils): Segment on Edge.Cuts
+    @(4877.00 mils, 602.00 mils): Segment of U$6 on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 31.50 mils; actual 22.80 mils)
+    Rule: board setup constraints silk text height; warning
+    @(3055.00 mils, 750.00 mils): Reference field of J1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4245.00 mils, 970.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(3880.00 mils, 985.00 mils): Reference field of ON/OFF1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3271.06 mils, 1470.13 mils): Segment of C3 on F.Silkscreen
+    @(3302.11 mils, 1438.50 mils): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(5125.00 mils, 1950.00 mils): Reference field of IC1
+    @(4875.00 mils, 1895.00 mils): Segment of IC1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4128.94 mils, 3854.87 mils): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4128.94 mils, 3854.87 mils): Segment of C12 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4221.06 mils, 4032.63 mils): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+    @(4221.06 mils, 4032.63 mils): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3940.00 mils, 3830.00 mils): Segment of R13 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4010.00 mils, 3830.00 mils): Segment of R13 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4015.00 mils, 3990.00 mils): Segment of R13 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4005.00 mils, 3990.00 mils): Arc of R13 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3736.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(3795.00 mils, 4210.00 mils): Arc of R5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3736.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(3785.00 mils, 4210.00 mils): Segment of R5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3795.00 mils, 4200.00 mils): Segment of R5 on F.Silkscreen
+    @(3736.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3806.00 mils, 4145.00 mils): Segment of LED1 on F.Silkscreen
+    @(3795.00 mils, 4210.00 mils): Arc of R5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3806.00 mils, 4145.00 mils): Segment of LED1 on F.Silkscreen
+    @(3795.00 mils, 4200.00 mils): Segment of R5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3795.00 mils, 4210.00 mils): Arc of R5 on F.Silkscreen
+    @(3796.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4141.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(4145.00 mils, 4200.00 mils): Segment of R4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4141.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(4135.00 mils, 4210.00 mils): Segment of R4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4141.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(4145.00 mils, 4210.00 mils): Arc of R4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4145.00 mils, 4200.00 mils): Segment of R4 on F.Silkscreen
+    @(4141.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4205.00 mils, 4210.00 mils): Arc of R4 on F.Silkscreen
+    @(4141.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4165.00 mils, 4185.00 mils): Polygon of R4 on F.Silkscreen
+    @(4141.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4135.00 mils, 4210.00 mils): Segment of R4 on F.Silkscreen
+    @(4141.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4141.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(4145.00 mils, 4210.00 mils): Arc of R4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4211.00 mils, 4145.00 mils): Segment of LED1 on F.Silkscreen
+    @(4145.00 mils, 4200.00 mils): Segment of R4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4205.00 mils, 4210.00 mils): Arc of R4 on F.Silkscreen
+    @(4211.00 mils, 4145.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4131.00 mils, 4265.00 mils): Segment of LED1 on F.Silkscreen
+    @(4145.00 mils, 4200.00 mils): Segment of R4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4145.00 mils, 4200.00 mils): Segment of R4 on F.Silkscreen
+    @(4201.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4205.00 mils, 4210.00 mils): Arc of R4 on F.Silkscreen
+    @(4201.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4131.00 mils, 4265.00 mils): Segment of LED1 on F.Silkscreen
+    @(4135.00 mils, 4210.00 mils): Segment of R4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4131.00 mils, 4265.00 mils): Segment of LED1 on F.Silkscreen
+    @(4140.00 mils, 4230.00 mils): Segment of R4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4131.00 mils, 4265.00 mils): Segment of LED1 on F.Silkscreen
+    @(4145.00 mils, 4210.00 mils): Arc of R4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4131.00 mils, 4265.00 mils): Segment of LED1 on F.Silkscreen
+    @(4140.00 mils, 4370.00 mils): Segment of R4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4140.00 mils, 4370.00 mils): Segment of R4 on F.Silkscreen
+    @(4191.00 mils, 4265.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3790.00 mils, 4370.00 mils): Segment of R5 on F.Silkscreen
+    @(3786.00 mils, 4265.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3785.00 mils, 4210.00 mils): Segment of R5 on F.Silkscreen
+    @(3796.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3790.00 mils, 4230.00 mils): Segment of R5 on F.Silkscreen
+    @(3796.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3795.00 mils, 4200.00 mils): Segment of R5 on F.Silkscreen
+    @(3796.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3790.00 mils, 4370.00 mils): Segment of R5 on F.Silkscreen
+    @(3796.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4531.00 mils, 4265.00 mils): Segment of LED1 on F.Silkscreen
+    @(4515.00 mils, 4185.00 mils): Polygon of R7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4541.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(4515.00 mils, 4185.00 mils): Polygon of R7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4541.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(4515.00 mils, 4185.00 mils): Polygon of R7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+    @(4290.00 mils, 3830.00 mils): Segment of R12 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4360.00 mils, 3830.00 mils): Segment of R12 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4285.00 mils, 3990.00 mils): Segment of R12 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4365.00 mils, 3990.00 mils): Segment of R12 on F.Silkscreen
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4295.00 mils, 3990.00 mils): Arc of R12 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4355.00 mils, 3990.00 mils): Arc of R12 on F.Silkscreen
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(3778.94 mils, 3854.87 mils): Segment of C13 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3778.94 mils, 3854.87 mils): Segment of C13 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(3871.06 mils, 4032.63 mils): Segment of C13 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3871.06 mils, 4032.63 mils): Segment of C13 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(3935.00 mils, 3990.00 mils): Segment of R13 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3945.00 mils, 3990.00 mils): Arc of R13 on F.Silkscreen
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2747.62 mils, 4002.31 mils): Segment of C16 on F.Silkscreen
+    @(2776.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2820.06 mils, 3982.63 mils): Segment of C16 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2890.00 mils, 3830.00 mils): Segment of R16 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2960.00 mils, 3830.00 mils): Segment of R16 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(3428.94 mils, 3854.87 mils): Segment of C14 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3428.94 mils, 3854.87 mils): Segment of C14 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(3521.06 mils, 4032.63 mils): Segment of C14 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3521.06 mils, 4032.63 mils): Segment of C14 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3240.00 mils, 3830.00 mils): Segment of R15 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3310.00 mils, 3830.00 mils): Segment of R15 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(3315.00 mils, 3990.00 mils): Segment of R15 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3305.00 mils, 3990.00 mils): Arc of R15 on F.Silkscreen
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3585.00 mils, 3990.00 mils): Segment of R14 on F.Silkscreen
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3590.00 mils, 3830.00 mils): Segment of R14 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(3595.00 mils, 3990.00 mils): Arc of R14 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3376.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(3440.00 mils, 4370.00 mils): Segment of R1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3576.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(3510.00 mils, 4370.00 mils): Segment of R1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 4410.00 mils): Segment of LED1 on F.Silkscreen
+    @(3465.00 mils, 4400.00 mils): Polygon of R1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3445.00 mils, 4200.00 mils): Segment of R1 on F.Silkscreen
+    @(3376.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3445.00 mils, 4200.00 mils): Segment of R1 on F.Silkscreen
+    @(3576.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3465.00 mils, 4185.00 mils): Polygon of R1 on F.Silkscreen
+    @(3376.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3465.00 mils, 4185.00 mils): Polygon of R1 on F.Silkscreen
+    @(3576.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3136.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(3155.00 mils, 4210.00 mils): Arc of R8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3136.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(3165.00 mils, 4210.00 mils): Segment of R8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3136.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(3095.00 mils, 4200.00 mils): Segment of R8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3136.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(3115.00 mils, 4185.00 mils): Polygon of R8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3235.00 mils, 3990.00 mils): Segment of R15 on F.Silkscreen
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(3245.00 mils, 3990.00 mils): Arc of R15 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3186.00 mils, 4265.00 mils): Segment of LED1 on F.Silkscreen
+    @(3160.00 mils, 4370.00 mils): Segment of R8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3176.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(3160.00 mils, 4370.00 mils): Segment of R8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(5060.00 mils, 3830.00 mils): Segment of R10 on F.Silkscreen
+    @(5176.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4990.00 mils, 3830.00 mils): Segment of R10 on F.Silkscreen
+    @(5176.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4710.00 mils, 3830.00 mils): Segment of R11 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(5178.94 mils, 3854.87 mils): Segment of C9 on F.Silkscreen
+    @(5176.00 mils, 4650.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(5176.00 mils, 4650.00 mils): Segment of LED1 on F.Silkscreen
+    @(5198.62 mils, 4032.63 mils): Arc of C9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4591.00 mils, 4265.00 mils): Segment of LED1 on F.Silkscreen
+    @(4560.00 mils, 4370.00 mils): Segment of R7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4576.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(4560.00 mils, 4370.00 mils): Segment of R7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4541.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(4565.00 mils, 4210.00 mils): Segment of R7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 4410.00 mils): Segment of LED1 on F.Silkscreen
+    @(4515.00 mils, 4400.00 mils): Polygon of R7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4576.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(4490.00 mils, 4370.00 mils): Segment of R7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4531.00 mils, 4265.00 mils): Segment of LED1 on F.Silkscreen
+    @(4495.00 mils, 4200.00 mils): Segment of R7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4541.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(4495.00 mils, 4200.00 mils): Segment of R7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4541.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(4495.00 mils, 4200.00 mils): Segment of R7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4541.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(4555.00 mils, 4210.00 mils): Arc of R7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4176.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(4210.00 mils, 4370.00 mils): Segment of R4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4140.00 mils, 4370.00 mils): Segment of R4 on F.Silkscreen
+    @(4176.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4776.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(4845.00 mils, 4200.00 mils): Segment of R2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4865.00 mils, 4185.00 mils): Polygon of R2 on F.Silkscreen
+    @(4776.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4776.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(4840.00 mils, 4370.00 mils): Segment of R2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4705.00 mils, 3990.00 mils): Arc of R11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4635.00 mils, 3990.00 mils): Segment of R11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4715.00 mils, 3990.00 mils): Segment of R11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4645.00 mils, 3990.00 mils): Arc of R11 on F.Silkscreen
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(5178.94 mils, 3854.87 mils): Segment of C9 on F.Silkscreen
+    @(5176.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 4410.00 mils): Segment of LED1 on F.Silkscreen
+    @(4165.00 mils, 4400.00 mils): Polygon of R4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 4410.00 mils): Segment of LED1 on F.Silkscreen
+    @(3815.00 mils, 4400.00 mils): Polygon of R5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 4410.00 mils): Segment of LED1 on F.Silkscreen
+    @(4865.00 mils, 4400.00 mils): Polygon of R2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 4410.00 mils): Segment of LED1 on F.Silkscreen
+    @(3115.00 mils, 4400.00 mils): Polygon of R8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3176.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(3090.00 mils, 4370.00 mils): Segment of R8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3790.00 mils, 4370.00 mils): Segment of R5 on F.Silkscreen
+    @(3776.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3776.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(3860.00 mils, 4370.00 mils): Segment of R5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3655.00 mils, 3990.00 mils): Arc of R14 on F.Silkscreen
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(3665.00 mils, 3990.00 mils): Segment of R14 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3077.94 mils, 3854.87 mils): Segment of C15 on F.Silkscreen
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(3170.06 mils, 4032.63 mils): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4478.94 mils, 3854.87 mils): Segment of C11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4571.06 mils, 4032.63 mils): Segment of C11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4828.94 mils, 3854.87 mils): Segment of C10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4921.06 mils, 4032.63 mils): Segment of C10 on F.Silkscreen
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4640.00 mils, 3830.00 mils): Segment of R11 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3660.00 mils, 3830.00 mils): Segment of R14 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3077.94 mils, 3854.87 mils): Segment of C15 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3170.06 mils, 4032.63 mils): Segment of C15 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4478.94 mils, 3854.87 mils): Segment of C11 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4571.06 mils, 4032.63 mils): Segment of C11 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+    @(4828.94 mils, 3854.87 mils): Segment of C10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4921.06 mils, 4032.63 mils): Segment of C10 on F.Silkscreen
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3126.00 mils, 4265.00 mils): Segment of LED1 on F.Silkscreen
+    @(3095.00 mils, 4200.00 mils): Segment of R8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3126.00 mils, 4265.00 mils): Segment of LED1 on F.Silkscreen
+    @(3115.00 mils, 4185.00 mils): Polygon of R8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3136.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(3095.00 mils, 4200.00 mils): Segment of R8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(3136.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(3115.00 mils, 4185.00 mils): Polygon of R8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2776.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+    @(2759.11 mils, 4337.50 mils): Reference field of R3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2745.00 mils, 4200.00 mils): Segment of R3 on F.Silkscreen
+    @(2776.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2776.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+    @(2765.00 mils, 4185.00 mils): Polygon of R3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2745.00 mils, 4400.00 mils): Segment of R3 on F.Silkscreen
+    @(2776.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2765.00 mils, 4400.00 mils): Polygon of R3 on F.Silkscreen
+    @(2776.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2694.11 mils, 3225.00 mils): Reference field of F3
+    @(2780.00 mils, 3220.00 mils): Segment of F2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2770.00 mils, 3220.00 mils): Segment of F2 on F.Silkscreen
+    @(2694.11 mils, 3225.00 mils): Reference field of F3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2694.11 mils, 3225.00 mils): Reference field of F3
+    @(2770.00 mils, 3170.00 mils): Segment of F3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2694.11 mils, 3225.00 mils): Reference field of F3
+    @(2770.00 mils, 3180.00 mils): Segment of F3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2770.00 mils, 3270.00 mils): Segment of F2 on F.Silkscreen
+    @(2697.11 mils, 3325.00 mils): Reference field of F2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2770.00 mils, 3280.00 mils): Segment of F2 on F.Silkscreen
+    @(2697.11 mils, 3325.00 mils): Reference field of F2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2770.00 mils, 3070.00 mils): Segment of SA on F.Silkscreen
+    @(2696.11 mils, 3119.50 mils): Reference field of SA
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2770.00 mils, 3080.00 mils): Segment of SA on F.Silkscreen
+    @(2696.11 mils, 3119.50 mils): Reference field of SA
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2689.11 mils, 2620.50 mils): Reference field of SOUT
+    @(2770.00 mils, 2570.00 mils): Segment of SOUT on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2689.11 mils, 2620.50 mils): Reference field of SOUT
+    @(2770.00 mils, 2580.00 mils): Segment of SOUT on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2820.00 mils, 2580.00 mils): Segment of SOUT on F.Silkscreen
+    @(2689.11 mils, 2620.50 mils): Reference field of SOUT
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2689.11 mils, 2620.50 mils): Reference field of SOUT
+    @(2830.00 mils, 2580.00 mils): Segment of SOUT on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2770.00 mils, 2720.00 mils): Segment of F0 on F.Silkscreen
+    @(2697.11 mils, 2723.50 mils): Reference field of F1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2780.00 mils, 2720.00 mils): Segment of F0 on F.Silkscreen
+    @(2697.11 mils, 2723.50 mils): Reference field of F1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2696.11 mils, 2820.50 mils): Reference field of F0
+    @(2770.00 mils, 2770.00 mils): Segment of F0 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2770.00 mils, 2780.00 mils): Segment of F0 on F.Silkscreen
+    @(2696.11 mils, 2820.50 mils): Reference field of F0
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2691.11 mils, 2919.50 mils): Reference field of SIN
+    @(2770.00 mils, 2870.00 mils): Segment of SIN on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2691.11 mils, 2919.50 mils): Reference field of SIN
+    @(2770.00 mils, 2880.00 mils): Segment of SIN on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2770.00 mils, 2970.00 mils): Segment of SB on F.Silkscreen
+    @(2690.11 mils, 3018.50 mils): Reference field of SB
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2770.00 mils, 2980.00 mils): Segment of SB on F.Silkscreen
+    @(2690.11 mils, 3018.50 mils): Reference field of SB
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5475.00 mils, 7350.00 mils): Circle of U$3 on F.Silkscreen
+    @(5475.00 mils, 7350.00 mils): NPTH pad of U$3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2475.00 mils, 7350.00 mils): Circle of U$4 on F.Silkscreen
+    @(2475.00 mils, 7350.00 mils): NPTH pad of U$4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5475.00 mils, 850.00 mils): Circle of U$1 on F.Silkscreen
+    @(5475.00 mils, 850.00 mils): NPTH pad of U$1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3925.00 mils, 1050.00 mils): Segment of D2 on F.Silkscreen
+    @(3875.00 mils, 1050.00 mils): PTH pad A [Net-(D2-PadA)] of D2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4125.00 mils, 1050.00 mils): Segment of D2 on F.Silkscreen
+    @(4175.00 mils, 1050.00 mils): PTH pad C [Net-(C4-Pad+)] of D2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3600.00 mils, 975.00 mils): Reference field of J2
+    @(3550.00 mils, 906.89 mils): PTH pad 3 [Net-(D2-PadA)] of J2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3875.00 mils, 790.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(3875.00 mils, 850.00 mils): PTH pad 1 [Net-(ON/OFF1-Pad1)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3875.00 mils, 790.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(3875.00 mils, 850.00 mils): PTH pad 1 [Net-(ON/OFF1-Pad1)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3895.00 mils, 790.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(3875.00 mils, 850.00 mils): PTH pad 1 [Net-(ON/OFF1-Pad1)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3895.00 mils, 790.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(3875.00 mils, 850.00 mils): PTH pad 1 [Net-(ON/OFF1-Pad1)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3875.00 mils, 905.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(3875.00 mils, 850.00 mils): PTH pad 1 [Net-(ON/OFF1-Pad1)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3895.00 mils, 905.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(3875.00 mils, 850.00 mils): PTH pad 1 [Net-(ON/OFF1-Pad1)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3895.00 mils, 910.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(3875.00 mils, 850.00 mils): PTH pad 1 [Net-(ON/OFF1-Pad1)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3915.00 mils, 910.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(3875.00 mils, 850.00 mils): PTH pad 1 [Net-(ON/OFF1-Pad1)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3995.00 mils, 790.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(4025.00 mils, 850.00 mils): PTH pad 2 [Net-(IC1-PadOUT)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3995.00 mils, 900.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(4025.00 mils, 850.00 mils): PTH pad 2 [Net-(IC1-PadOUT)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3995.00 mils, 790.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(4025.00 mils, 850.00 mils): PTH pad 2 [Net-(IC1-PadOUT)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3995.00 mils, 790.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(4175.00 mils, 850.00 mils): PTH pad 3 [Net-(C6-Pad1)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4175.00 mils, 790.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(4175.00 mils, 850.00 mils): PTH pad 3 [Net-(C6-Pad1)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4175.00 mils, 910.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(4175.00 mils, 850.00 mils): PTH pad 3 [Net-(C6-Pad1)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4175.00 mils, 910.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(4025.00 mils, 850.00 mils): PTH pad 2 [Net-(IC1-PadOUT)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4175.00 mils, 910.00 mils): Segment of ON/OFF1 on F.Silkscreen
+    @(4175.00 mils, 850.00 mils): PTH pad 3 [Net-(C6-Pad1)] of ON/OFF1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4425.00 mils, 1962.50 mils): Reference field of C7
+    @(4475.00 mils, 1900.00 mils): PTH pad - [GND] of C7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3746.00 mils, 4145.00 mils): Segment of LED1 on F.Silkscreen
+    @(3825.00 mils, 4150.00 mils): PTH pad 1 [Net-(R5-Pad1)] of R5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3806.00 mils, 4145.00 mils): Segment of LED1 on F.Silkscreen
+    @(3825.00 mils, 4150.00 mils): PTH pad 1 [Net-(R5-Pad1)] of R5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4141.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(4175.00 mils, 4150.00 mils): PTH pad 1 [Net-(R4-Pad1)] of R4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4151.00 mils, 4145.00 mils): Segment of LED1 on F.Silkscreen
+    @(4175.00 mils, 4150.00 mils): PTH pad 1 [Net-(R4-Pad1)] of R4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2976.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+    @(2774.00 mils, 3962.50 mils): PTH pad 1 [Net-(C16-Pad1)] of C16
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3146.00 mils, 4145.00 mils): Segment of LED1 on F.Silkscreen
+    @(3125.00 mils, 4150.00 mils): PTH pad 1 [Net-(R8-Pad1)] of R8
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4541.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(4525.00 mils, 4150.00 mils): PTH pad 1 [Net-(R7-Pad1)] of R7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4551.00 mils, 4145.00 mils): Segment of LED1 on F.Silkscreen
+    @(4525.00 mils, 4150.00 mils): PTH pad 1 [Net-(R7-Pad1)] of R7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4576.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(4525.00 mils, 4150.00 mils): PTH pad 1 [Net-(R7-Pad1)] of R7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4776.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(4875.00 mils, 4150.00 mils): PTH pad 1 [Net-(R2-Pad1)] of R2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4976.00 mils, 4450.00 mils): Segment of LED1 on F.Silkscreen
+    @(3475.00 mils, 4450.00 mils): PTH pad 2 [Net-(LED1-Pad6)] of R1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4976.00 mils, 4450.00 mils): Segment of LED1 on F.Silkscreen
+    @(4175.00 mils, 4450.00 mils): PTH pad 2 [Net-(LED1-Pad10)] of R4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4976.00 mils, 4450.00 mils): Segment of LED1 on F.Silkscreen
+    @(4525.00 mils, 4450.00 mils): PTH pad 2 [Net-(LED1-Pad12)] of R7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4976.00 mils, 4450.00 mils): Segment of LED1 on F.Silkscreen
+    @(4875.00 mils, 4450.00 mils): PTH pad 2 [Net-(LED1-Pad14)] of R2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4976.00 mils, 4450.00 mils): Segment of LED1 on F.Silkscreen
+    @(3125.00 mils, 4450.00 mils): PTH pad 2 [Net-(LED1-Pad4)] of R8
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4976.00 mils, 4450.00 mils): Segment of LED1 on F.Silkscreen
+    @(3825.00 mils, 4450.00 mils): PTH pad 2 [Net-(LED1-Pad8)] of R5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3176.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(3125.00 mils, 4150.00 mils): PTH pad 1 [Net-(R8-Pad1)] of R8
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3376.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(3475.00 mils, 4150.00 mils): PTH pad 1 [Net-(R1-Pad1)] of R1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3576.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(3475.00 mils, 4150.00 mils): PTH pad 1 [Net-(R1-Pad1)] of R1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3776.00 mils, 4210.00 mils): Circle of LED1 on F.Silkscreen
+    @(3825.00 mils, 4150.00 mils): PTH pad 1 [Net-(R5-Pad1)] of R5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4525.00 mils, 4012.50 mils): PTH pad 1 [Net-(C11-Pad1)] of C11
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4175.00 mils, 4012.50 mils): PTH pad 1 [Net-(C12-Pad1)] of C12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(3825.00 mils, 4012.50 mils): PTH pad 1 [Net-(C13-Pad1)] of C13
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(3124.00 mils, 4012.50 mils): PTH pad 1 [Net-(C15-Pad1)] of C15
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(3475.00 mils, 4012.50 mils): PTH pad 1 [Net-(C14-Pad1)] of C14
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2976.00 mils, 3990.00 mils): Segment of LED1 on F.Silkscreen
+    @(4875.00 mils, 4012.50 mils): PTH pad 1 [Net-(C10-Pad1)] of C10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3136.00 mils, 4205.00 mils): Segment of LED1 on F.Silkscreen
+    @(3125.00 mils, 4150.00 mils): PTH pad 1 [Net-(R8-Pad1)] of R8
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2776.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+    @(2774.00 mils, 3962.50 mils): PTH pad 1 [Net-(C16-Pad1)] of C16
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2776.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+    @(2775.00 mils, 4150.00 mils): PTH pad 1 [Net-(R3-Pad1)] of R3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2776.00 mils, 3950.00 mils): Segment of LED1 on F.Silkscreen
+    @(2775.00 mils, 4450.00 mils): PTH pad 2 [Net-(LED1-Pad2)] of R3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2694.11 mils, 3225.00 mils): Reference field of F3
+    @(2800.00 mils, 3150.00 mils): PTH pad 1 [Net-(F3-Pad1)] of F3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3025.00 mils, 1450.00 mils): Segment of D1 on F.Silkscreen
+    @(3075.00 mils, 1450.00 mils): PTH pad C [Net-(C3-Pad1)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2825.00 mils, 1450.00 mils): Segment of D1 on F.Silkscreen
+    @(2775.00 mils, 1450.00 mils): PTH pad A [GND] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2475.00 mils, 850.00 mils): Circle of U$2 on F.Silkscreen
+    @(2475.00 mils, 850.00 mils): NPTH pad of U$2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2689.11 mils, 2620.50 mils): Reference field of SOUT
+    @(2800.00 mils, 2550.00 mils): PTH pad 1 [Net-(J4-Pad8)] of SOUT
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2689.11 mils, 2620.50 mils): Reference field of SOUT
+    @(2650.00 mils, 2550.00 mils): PTH pad 8 [Net-(J4-Pad8)] of J4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2691.11 mils, 2919.50 mils): Reference field of SIN
+    @(2800.00 mils, 2850.00 mils): PTH pad 1 [Net-(J4-Pad5)] of SIN
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2690.11 mils, 3018.50 mils): Reference field of SB
+    @(2650.00 mils, 2950.00 mils): PTH pad 4 [Net-(J4-Pad4)] of J4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2690.11 mils, 3018.50 mils): Reference field of SB
+    @(2800.00 mils, 2950.00 mils): PTH pad 1 [Net-(J4-Pad4)] of SB
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

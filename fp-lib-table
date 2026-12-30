@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "picv4") (type "KiCad") (uri "$(KIPRJMOD)/unigib-mk14-clone.pretty") (options "") (descr ""))
+)

@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "picv4-eagle-import") (type "Legacy") (uri "${KIPRJMOD}/picv4-eagle-import.lib") (options "") (descr ""))
+)
