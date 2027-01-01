@@ -5,3 +5,24 @@ _autosave-*
 fp-info-cache
 ~*.lck
 *.kicad_prl
+
+# KiCad backup files.
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+
+# KiCad session and rescue files.
+*.ses
+*_saved.*
+rescue-backup/
+
+# Exported netlists.
+*.cir
+*.net
+
+# Temporary files from editors and spreadsheet applications.
+*.tmp
+*~
+~$*

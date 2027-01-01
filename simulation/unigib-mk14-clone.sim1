@@ -1,0 +1,185 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Push" CircId="A1-2" mainComp="false" Show_id="true" Show_Val="true" Pos="-200,-300" rotation="0" hflip="1" vflip="1" label="A1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="ABORT1-3" mainComp="false" Show_id="true" Show_Val="true" Pos="-100,-300" rotation="0" hflip="1" vflip="1" label="ABORT1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="B1-4" mainComp="false" Show_id="true" Show_Val="true" Pos="0,-300" rotation="0" hflip="1" vflip="1" label="B1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Capacitor" CircId="C1-5" mainComp="false" Show_id="true" Show_Val="true" Pos="100,-300" rotation="0" hflip="1" vflip="1" label="C1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="15 pF" />
+
+<item itemtype="Capacitor" CircId="C2-6" mainComp="false" Show_id="true" Show_Val="true" Pos="200,-300" rotation="0" hflip="1" vflip="1" label="C2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="15 pF" />
+
+<item itemtype="Capacitor" CircId="C3-7" mainComp="false" Show_id="true" Show_Val="true" Pos="300,-300" rotation="0" hflip="1" vflip="1" label="C3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="4.7 nF" />
+
+<item itemtype="Capacitor" CircId="C4-8" mainComp="false" Show_id="true" Show_Val="true" Pos="-400,-200" rotation="0" hflip="1" vflip="1" label="C4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="100 uF" />
+
+<item itemtype="Capacitor" CircId="C5-9" mainComp="false" Show_id="true" Show_Val="true" Pos="-300,-200" rotation="0" hflip="1" vflip="1" label="C5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="0.1 uF" />
+
+<item itemtype="Capacitor" CircId="C6-10" mainComp="false" Show_id="true" Show_Val="true" Pos="-200,-200" rotation="0" hflip="1" vflip="1" label="C6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="0.1 uF" />
+
+<item itemtype="Capacitor" CircId="C7-11" mainComp="false" Show_id="true" Show_Val="true" Pos="-100,-200" rotation="0" hflip="1" vflip="1" label="C7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="22 uF" />
+
+<item itemtype="Capacitor" CircId="C8-12" mainComp="false" Show_id="true" Show_Val="true" Pos="0,-200" rotation="0" hflip="1" vflip="1" label="C8" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="0.1 uF" />
+
+<item itemtype="Capacitor" CircId="C9-13" mainComp="false" Show_id="true" Show_Val="true" Pos="100,-200" rotation="0" hflip="1" vflip="1" label="C9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="10 nF" />
+
+<item itemtype="Capacitor" CircId="C10-14" mainComp="false" Show_id="true" Show_Val="true" Pos="200,-200" rotation="0" hflip="1" vflip="1" label="C10" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="10 nF" />
+
+<item itemtype="Capacitor" CircId="C11-15" mainComp="false" Show_id="true" Show_Val="true" Pos="300,-200" rotation="0" hflip="1" vflip="1" label="C11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="10 nF" />
+
+<item itemtype="Capacitor" CircId="C12-16" mainComp="false" Show_id="true" Show_Val="true" Pos="-400,-100" rotation="0" hflip="1" vflip="1" label="C12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="10 nF" />
+
+<item itemtype="Capacitor" CircId="C13-17" mainComp="false" Show_id="true" Show_Val="true" Pos="-300,-100" rotation="0" hflip="1" vflip="1" label="C13" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="10 nF" />
+
+<item itemtype="Capacitor" CircId="C14-18" mainComp="false" Show_id="true" Show_Val="true" Pos="-200,-100" rotation="0" hflip="1" vflip="1" label="C14" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="10 nF" />
+
+<item itemtype="Capacitor" CircId="C15-19" mainComp="false" Show_id="true" Show_Val="true" Pos="-100,-100" rotation="0" hflip="1" vflip="1" label="C15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="10 nF" />
+
+<item itemtype="Capacitor" CircId="C16-20" mainComp="false" Show_id="true" Show_Val="true" Pos="0,-100" rotation="0" hflip="1" vflip="1" label="C16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="10 nF" />
+
+<item itemtype="Capacitor" CircId="C17-21" mainComp="false" Show_id="true" Show_Val="true" Pos="100,-100" rotation="0" hflip="1" vflip="1" label="C17" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Capacitance="10-XX F" />
+
+<item itemtype="Diode" CircId="D1-22" mainComp="false" Show_id="true" Show_Val="true" Pos="200,-100" rotation="0" hflip="1" vflip="1" label="D1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Diode" CircId="D2-23" mainComp="false" Show_id="true" Show_Val="true" Pos="300,-100" rotation="0" hflip="1" vflip="1" label="D2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Diode" CircId="D3-24" mainComp="false" Show_id="true" Show_Val="true" Pos="-400,0" rotation="0" hflip="1" vflip="1" label="D3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Push" CircId="E1-25" mainComp="false" Show_id="true" Show_Val="true" Pos="-300,0" rotation="0" hflip="1" vflip="1" label="E1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="F0-26" mainComp="false" Show_id="true" Show_Val="true" Pos="-200,0" rotation="0" hflip="1" vflip="1" label="F0" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="F1-27" mainComp="false" Show_id="true" Show_Val="true" Pos="-100,0" rotation="0" hflip="1" vflip="1" label="F1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="F2-28" mainComp="false" Show_id="true" Show_Val="true" Pos="0,0" rotation="0" hflip="1" vflip="1" label="F2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="F3-29" mainComp="false" Show_id="true" Show_Val="true" Pos="100,0" rotation="0" hflip="1" vflip="1" label="F3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="F4-30" mainComp="false" Show_id="true" Show_Val="true" Pos="200,0" rotation="0" hflip="1" vflip="1" label="F4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="GO1-32" mainComp="false" Show_id="true" Show_Val="true" Pos="-400,100" rotation="0" hflip="1" vflip="1" label="GO1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Led" CircId="LED2-38" mainComp="false" Show_id="true" Show_Val="true" Pos="200,100" rotation="0" hflip="1" vflip="1" label="LED2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="false" Threshold="2 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Push" CircId="MEM1-39" mainComp="false" Show_id="true" Show_Val="true" Pos="300,100" rotation="0" hflip="1" vflip="1" label="MEM1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="ON/OFF1-40" mainComp="false" Show_id="true" Show_Val="true" Pos="-400,200" rotation="0" hflip="1" vflip="1" label="ON/OFF1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="BJT" CircId="Q1-41" mainComp="false" Show_id="true" Show_Val="true" Pos="-300,200" rotation="0" hflip="1" vflip="1" label="Q1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="BJT" CircId="Q2-42" mainComp="false" Show_id="true" Show_Val="true" Pos="-200,200" rotation="0" hflip="1" vflip="1" label="Q2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="BJT" CircId="Q3-43" mainComp="false" Show_id="true" Show_Val="true" Pos="-100,200" rotation="0" hflip="1" vflip="1" label="Q3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="BJT" CircId="Q4-44" mainComp="false" Show_id="true" Show_Val="true" Pos="0,200" rotation="0" hflip="1" vflip="1" label="Q4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="BJT" CircId="Q5-45" mainComp="false" Show_id="true" Show_Val="true" Pos="100,200" rotation="0" hflip="1" vflip="1" label="Q5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="BJT" CircId="Q6-46" mainComp="false" Show_id="true" Show_Val="true" Pos="200,200" rotation="0" hflip="1" vflip="1" label="Q6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="BJT" CircId="Q7-47" mainComp="false" Show_id="true" Show_Val="true" Pos="300,200" rotation="0" hflip="1" vflip="1" label="Q7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="BJT" CircId="Q8-48" mainComp="false" Show_id="true" Show_Val="true" Pos="-400,300" rotation="0" hflip="1" vflip="1" label="Q8" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="BJT" CircId="Q9-49" mainComp="false" Show_id="true" Show_Val="true" Pos="-300,300" rotation="0" hflip="1" vflip="1" label="Q9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="BJT" CircId="Q11-50" mainComp="false" Show_id="true" Show_Val="true" Pos="-200,300" rotation="0" hflip="1" vflip="1" label="Q11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="Resistor" CircId="R1-51" mainComp="false" Show_id="true" Show_Val="true" Pos="-100,300" rotation="0" hflip="1" vflip="1" label="R1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="R2-52" mainComp="false" Show_id="true" Show_Val="true" Pos="0,300" rotation="0" hflip="1" vflip="1" label="R2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="R3-53" mainComp="false" Show_id="true" Show_Val="true" Pos="100,300" rotation="0" hflip="1" vflip="1" label="R3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="R4-54" mainComp="false" Show_id="true" Show_Val="true" Pos="200,300" rotation="0" hflip="1" vflip="1" label="R4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="R5-55" mainComp="false" Show_id="true" Show_Val="true" Pos="300,300" rotation="0" hflip="1" vflip="1" label="R5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="R6-56" mainComp="false" Show_id="true" Show_Val="true" Pos="-400,400" rotation="0" hflip="1" vflip="1" label="R6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="R7-57" mainComp="false" Show_id="true" Show_Val="true" Pos="-300,400" rotation="0" hflip="1" vflip="1" label="R7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="R8-58" mainComp="false" Show_id="true" Show_Val="true" Pos="-200,400" rotation="0" hflip="1" vflip="1" label="R8" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="R9-59" mainComp="false" Show_id="true" Show_Val="true" Pos="-100,400" rotation="0" hflip="1" vflip="1" label="R9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Resistor" CircId="R10-60" mainComp="false" Show_id="true" Show_Val="true" Pos="0,400" rotation="0" hflip="1" vflip="1" label="R10" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Resistor" CircId="R11-61" mainComp="false" Show_id="true" Show_Val="true" Pos="100,400" rotation="0" hflip="1" vflip="1" label="R11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Resistor" CircId="R12-62" mainComp="false" Show_id="true" Show_Val="true" Pos="200,400" rotation="0" hflip="1" vflip="1" label="R12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Resistor" CircId="R13-63" mainComp="false" Show_id="true" Show_Val="true" Pos="300,400" rotation="0" hflip="1" vflip="1" label="R13" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Resistor" CircId="R14-64" mainComp="false" Show_id="true" Show_Val="true" Pos="-400,500" rotation="0" hflip="1" vflip="1" label="R14" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Resistor" CircId="R15-65" mainComp="false" Show_id="true" Show_Val="true" Pos="-300,500" rotation="0" hflip="1" vflip="1" label="R15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Resistor" CircId="R16-66" mainComp="false" Show_id="true" Show_Val="true" Pos="-200,500" rotation="0" hflip="1" vflip="1" label="R16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Resistor" CircId="R17-67" mainComp="false" Show_id="true" Show_Val="true" Pos="-100,500" rotation="0" hflip="1" vflip="1" label="R17" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="4k7 Ω" />
+
+<item itemtype="Resistor" CircId="R18-68" mainComp="false" Show_id="true" Show_Val="true" Pos="0,500" rotation="0" hflip="1" vflip="1" label="R18" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="R19-69" mainComp="false" Show_id="true" Show_Val="true" Pos="100,500" rotation="0" hflip="1" vflip="1" label="R19" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="R20-70" mainComp="false" Show_id="true" Show_Val="true" Pos="200,500" rotation="0" hflip="1" vflip="1" label="R20" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="R21-71" mainComp="false" Show_id="true" Show_Val="true" Pos="300,500" rotation="0" hflip="1" vflip="1" label="R21" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="R22-72" mainComp="false" Show_id="true" Show_Val="true" Pos="-400,600" rotation="0" hflip="1" vflip="1" label="R22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="R23-73" mainComp="false" Show_id="true" Show_Val="true" Pos="-300,600" rotation="0" hflip="1" vflip="1" label="R23" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="R24-74" mainComp="false" Show_id="true" Show_Val="true" Pos="-200,600" rotation="0" hflip="1" vflip="1" label="R24" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="R25-75" mainComp="false" Show_id="true" Show_Val="true" Pos="-100,600" rotation="0" hflip="1" vflip="1" label="R25" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="R26-76" mainComp="false" Show_id="true" Show_Val="true" Pos="0,600" rotation="0" hflip="1" vflip="1" label="R26" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="R27-77" mainComp="false" Show_id="true" Show_Val="true" Pos="100,600" rotation="0" hflip="1" vflip="1" label="R27" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="470 Ω" />
+
+<item itemtype="Resistor" CircId="R28-78" mainComp="false" Show_id="true" Show_Val="true" Pos="200,600" rotation="0" hflip="1" vflip="1" label="R28" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="R29-79" mainComp="false" Show_id="true" Show_Val="true" Pos="300,600" rotation="0" hflip="1" vflip="1" label="R29" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="R30-80" mainComp="false" Show_id="true" Show_Val="true" Pos="-400,700" rotation="0" hflip="1" vflip="1" label="R30" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="R31-81" mainComp="false" Show_id="true" Show_Val="true" Pos="-300,700" rotation="0" hflip="1" vflip="1" label="R31" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="R32-82" mainComp="false" Show_id="true" Show_Val="true" Pos="-200,700" rotation="0" hflip="1" vflip="1" label="R32" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Push" CircId="RESET/SC/MP1-83" mainComp="false" Show_id="true" Show_Val="true" Pos="-100,700" rotation="0" hflip="1" vflip="1" label="RESET/SC/MP1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="RESET1-84" mainComp="false" Show_id="true" Show_Val="true" Pos="0,700" rotation="0" hflip="1" vflip="1" label="RESET1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="SA1-85" mainComp="false" Show_id="true" Show_Val="true" Pos="100,700" rotation="0" hflip="1" vflip="1" label="SA1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="SB1-86" mainComp="false" Show_id="true" Show_Val="true" Pos="200,700" rotation="0" hflip="1" vflip="1" label="SB1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="TERM1-89" mainComp="false" Show_id="true" Show_Val="true" Pos="-300,800" rotation="0" hflip="1" vflip="1" label="TERM1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="MCU" CircId="U1-92" mainComp="false" Show_id="true" Show_Val="false" Pos="-50,3120" rotation="0" hflip="1" vflip="1" label="U1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="20 MHz" Package="p16F877" Program="C:\Users\daver\git\unigib-mk14-clone\firmware\PIC14_280723\PIC14_280723.HEX" Auto_Load="true" saveEepr="true" Logic_Symbol="false" MainMcu="true" />
+
+<item itemtype="Push" CircId="UNK0-93" mainComp="false" Show_id="true" Show_Val="true" Pos="100,800" rotation="0" hflip="1" vflip="1" label="UNK0" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="UNK1-94" mainComp="false" Show_id="true" Show_Val="true" Pos="200,800" rotation="0" hflip="1" vflip="1" label="UNK1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="UNK2-95" mainComp="false" Show_id="true" Show_Val="true" Pos="300,800" rotation="0" hflip="1" vflip="1" label="UNK2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="UNK3-96" mainComp="false" Show_id="true" Show_Val="true" Pos="-400,900" rotation="0" hflip="1" vflip="1" label="UNK3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="UNK4-97" mainComp="false" Show_id="true" Show_Val="true" Pos="-300,900" rotation="0" hflip="1" vflip="1" label="UNK4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="UNK5-98" mainComp="false" Show_id="true" Show_Val="true" Pos="-200,900" rotation="0" hflip="1" vflip="1" label="UNK5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="UNK6-99" mainComp="false" Show_id="true" Show_Val="true" Pos="-100,900" rotation="0" hflip="1" vflip="1" label="UNK6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="UNK7-100" mainComp="false" Show_id="true" Show_Val="true" Pos="0,900" rotation="0" hflip="1" vflip="1" label="UNK7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="UNK8-101" mainComp="false" Show_id="true" Show_Val="true" Pos="100,900" rotation="0" hflip="1" vflip="1" label="UNK8" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="UNK9-102" mainComp="false" Show_id="true" Show_Val="true" Pos="200,900" rotation="0" hflip="1" vflip="1" label="UNK9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+</circuit>

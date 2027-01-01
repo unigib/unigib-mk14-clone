@@ -1,0 +1,24 @@
+        LIST P=16F877
+
+STATUS  EQU 0x03
+PORTA   EQU 0x05
+PORTB   EQU 0x06
+PORTC   EQU 0x07
+TRISB   EQU 0x86
+TRISC   EQU 0x87
+ADCON1  EQU 0x9F
+
+        __CONFIG 0x3D3A
+        ORG 0
+        BSF STATUS, 5
+        MOVLW 0x06
+        MOVWF ADCON1
+        CLRF TRISB
+        CLRF TRISC
+        BCF STATUS, 5
+        BSF PORTB, 0
+LOOP    BCF PORTC, 0
+        BTFSS PORTA, 5
+        BSF PORTC, 0
+        GOTO LOOP
+        END

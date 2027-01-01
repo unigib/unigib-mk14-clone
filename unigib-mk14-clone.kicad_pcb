@@ -46,7 +46,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -33589,7 +33588,7 @@
 		(property "Reference" "U$6"
 			(at -5.08 0 0)
 			(layer "F.SilkS")
-			(uuid "688fc388-17f3-408e-8798-09cdd11b12e4")
+			(uuid "c4abb308-ced2-4e8f-8c34-4ed00c1fa3b0")
 			(effects
 				(font
 					(size 1.2065 1.2065)
@@ -33601,7 +33600,7 @@
 		(property "Value" "BATTERY-CHARGER-LI-PROT"
 			(at 0 8.89 90)
 			(layer "F.Fab")
-			(uuid "4fb9d92a-0dda-49e6-99b9-f04a9f889248")
+			(uuid "f0282268-cb13-4e62-9483-8863cf4b964e")
 			(effects
 				(font
 					(size 1.2065 1.2065)
@@ -33614,7 +33613,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2282b87c-c34a-48fb-ae5b-f12b52cce8ea")
+			(uuid "5040864b-dca2-4459-8828-aa1c9f385848")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33625,7 +33624,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e4abe5df-db23-460f-90e3-01f427dee816")
+			(uuid "0651caf5-9333-4245-b819-243476499a1c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36556,7 +36555,7 @@
 		(property "Reference" "U$5"
 			(at -8.89 6.35 90)
 			(layer "B.SilkS")
-			(uuid "280b2c18-1083-4a04-8381-288c542c8091")
+			(uuid "923eeba6-6c0c-41fd-b14e-c8a88e511c7c")
 			(effects
 				(font
 					(size 1.2065 1.2065)
@@ -36568,7 +36567,7 @@
 		(property "Value" "USB-SERIAL-FT232R"
 			(at -3.81 -6.35 0)
 			(layer "B.Fab")
-			(uuid "49c3cb66-09f3-4647-aef7-ab9d8c0f5cc5")
+			(uuid "c7edd0b5-ba57-45f4-8ad9-92bdcb7aeaae")
 			(effects
 				(font
 					(size 1.2065 1.2065)
@@ -36581,7 +36580,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b09c23b7-cbef-4dbd-993b-d7fa640e9d08")
+			(uuid "b9991ded-f63a-4684-80f3-9854029b1c90")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36592,7 +36591,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4db97bc6-adf9-4dc5-a723-4f0b1e04fe41")
+			(uuid "8c56169a-20d8-44ae-a25d-4f214377f462")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37257,6 +37256,54 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "00000000-0000-0000-0000-000015c78150")
+	)
+	(gr_text "D1"
+		(at 73.025 37.465 0)
+		(layer "F.SilkS")
+		(uuid "1b6db7b8-5cc1-4b72-8247-8087cad4b980")
+		(effects
+			(font
+				(size 0.94107 0.94107)
+				(thickness 0.094107)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "D2"
+		(at 100.965 27.305 0)
+		(layer "F.SilkS")
+		(uuid "4b1ff3c5-aea4-4c51-bb9e-0e7f3db4c578")
+		(effects
+			(font
+				(size 0.94107 0.94107)
+				(thickness 0.094107)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "C1"
+		(at 99.695 50.165 0)
+		(layer "F.SilkS")
+		(uuid "7c53d24f-282a-478f-9dc7-b9793fca45ef")
+		(effects
+			(font
+				(size 1.2065 1.2065)
+				(thickness 0.12065)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "C2"
+		(at 106.045 50.165 0)
+		(layer "F.SilkS")
+		(uuid "01d02324-94a3-4c46-b151-22fbf252f3ee")
+		(effects
+			(font
+				(size 1.2065 1.2065)
+				(thickness 0.12065)
+			)
+			(justify left bottom)
+		)
 	)
 	(gr_text "GIBRALTAR \nUNIVERSITY\n"
 		(at 80.645 192.4558 0)
